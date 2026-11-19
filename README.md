@@ -5,7 +5,7 @@
 I build web applications and APIs using TypeScript, Node.js, React,
 Next.js and PostgreSQL.
 
-I'm currently looking for a Junior Software Engineer or Full-Stack
+I'm currently looking for a Software Engineer or Full-Stack
 Developer opportunity in the United States.
 
 ### Tech Stack
