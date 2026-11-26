@@ -26,6 +26,7 @@ Developer opportunity in the United States.
 - Sequelize
 
 **Other**
+- Python
 - Git
 - AWS
 - Docker
