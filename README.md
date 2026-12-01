@@ -35,7 +35,7 @@ Developer opportunity in the United States.
 
 ### Featured Projects
 
-🔹 **Human Traffic Raleigh**  
+🔹 **Walking Traffic Raleigh**  
 A web application for visualizing pedestrian activity using
 geospatial data.
 
